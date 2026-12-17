@@ -2,6 +2,8 @@ module github.com/fortnoxab/alertmanager-bot
 
 go 1.26.0
 
+toolchain go1.27.5
+
 require (
 	github.com/fortnoxab/fnxlogrus v0.0.0-20220823093317-6a580c56b8fd
 	github.com/fortnoxab/ginprometheus v0.0.0-20211026110220-d3da4ce1dc2b
